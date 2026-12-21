@@ -51,6 +51,7 @@ Model Context Protocol gives agents tools. These let an agent control the actual
 - [ElevenLabs MCP](https://github.com/elevenlabs/elevenlabs-mcp) — Official ElevenLabs TTS, voice cloning, transcription, conversational AI.
 - [Runway API MCP](https://github.com/runwayml/runway-api-mcp-server) — Official Runway text-to-image, image-to-video, upscaling.
 - [Suno MCP](https://github.com/AceDataCloud/SunoMCP) — Suno music + lyrics + cover workflows.
+- [Producer MCP](https://github.com/AceDataCloud/ProducerMCP) — Lets agents extend a track, replace a time range, and retrieve the edit through a metered music API.
 - [ComfyUI Cloud MCP](https://github.com/Comfy-Org/comfy-cloud-mcp) — Official ComfyUI Cloud MCP for workflow execution.
 - [ComfyUI MCP (local)](https://github.com/joenorton/comfyui-mcp-server) — Lightweight Python MCP for a local ComfyUI instance.
 - [FFmpeg / Video-Audio MCP](https://github.com/misbahsy/video-audio-mcp) — FFmpeg-powered trimming, transitions, overlays.
