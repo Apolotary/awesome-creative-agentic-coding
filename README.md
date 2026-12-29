@@ -156,6 +156,7 @@ Where the agentic part *is* the artwork.
 
 - [Xemantic — Agentic AI & Creative Coding](https://xemantic.com/ai/workshops/) — Berlin workshops by Kazik Pogoda; OPENRNDR + Claude. Companion repo: [`xemantic-ai-workshop`](https://github.com/xemantic/xemantic-ai-workshop).
 - [Anthropic — Claude for Creative Work academic partners](https://www.anthropic.com/news/claude-for-creative-work) — RISD (Art & Computation), Ringling, Goldsmiths MA/MFA Computational Arts.
+- [DSH Explore](https://dshapp.ai/plugin) — Search for interactive art in a DeepSeek Harness chat, preview it and adapt a supported work into an attributed prompt.
 
 ## Related Lists
 
